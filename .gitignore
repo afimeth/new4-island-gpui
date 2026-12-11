@@ -1,0 +1,56 @@
+# --- secrets ---
+token
+*.token
+*.key
+*.pem
+*.pw
+*.keystore
+adb_keys
+*.keys
+authorized_keys
+credentials*
+.env*
+!.env.example
+cookies*
+*.sqlite
+*.sqlite3
+*.db
+node.token
+# --- state and logs ---
+state/
+logs/
+*.log
+receipts*.jsonl
+*.pid
+# --- build output / deps ---
+target/
+build/
+dist/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.apk
+*.idsig
+*.dex
+*.so
+*.o
+*.class
+# --- archives / binaries ---
+*.zip
+*.img
+*.bin
+*.gguf
+*.tar*
+*.tgz
+*.7z
+# --- backups ---
+*.bak
+*.bak[0-9]*
+*.broken
+backup-*/
+pre-*/
+# --- browser profiles ---
+profile*/
+firefox*/
